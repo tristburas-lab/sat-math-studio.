@@ -1,0 +1,49 @@
+# Algebra
+Linear equations|ax + b = c → x = (c − b)/a, a ≠ 0|Distribute, combine like terms, and do the same operation to each side. Cancellation can leave a true identity or a contradiction.
+Slope|m = (y₂ − y₁)/(x₂ − x₁)|Horizontal lines have slope 0. Vertical lines have undefined slope.
+Line forms|y = mx + b · y − y₁ = m(x − x₁) · Ax + By = C|The slope is −A/B when B ≠ 0. Set y = 0 for an x-intercept and x = 0 for a y-intercept.
+Parallel and perpendicular lines|m₁ = m₂ · m₁m₂ = −1|Distinct parallel nonvertical lines have the same slope. Nonvertical perpendicular lines have negative reciprocal slopes. Horizontal and vertical lines are perpendicular.
+Linear functions and models|f(x) = mx + b · Δy = mΔx|The intercept is the initial value at x = 0. The slope is the rate of change with units of output per unit of input.
+Systems|Substitute one equation or eliminate a variable.|Intersecting lines give one solution. Distinct parallel lines give none. Coincident lines give infinitely many solutions.
+Inequalities|a < b → −a > −b|Reverse the sign when multiplying or dividing by a negative. Use a solid boundary for ≤ or ≥ and a dashed boundary for < or >. Test a point to find the correct side.
+# Advanced Math
+Exponent properties|aᵐaⁿ = aᵐ⁺ⁿ · aᵐ/aⁿ = aᵐ⁻ⁿ · (aᵐ)ⁿ = a^(mn)|For nonzero a, a⁰ = 1 and a⁻ⁿ = 1/aⁿ. For positive a, a^(m/n) equals the nth root of aᵐ.
+Radicals and absolute value|√(x²) = ∣x∣ · ∣u∣ = k → u = ±k for k ≥ 0|The principal square root is nonnegative. Check for extraneous candidates after squaring. An absolute value cannot equal a negative number.
+Factoring identities|a² − b² = (a − b)(a + b) · (a ± b)² = a² ± 2ab + b²|Factor out a greatest common factor first. If a product equals zero, at least one factor equals zero.
+Polynomial zeros|p(r) = 0 ⇔ (x − r) is a factor|At a real root of odd multiplicity the graph crosses the axis. At a root of even multiplicity it touches and turns.
+Quadratic formula|x = (−b ± √(b² − 4ac))/(2a)|For ax² + bx + c = 0 with a ≠ 0. The discriminant is positive for two distinct real roots, zero for one, and negative for none.
+Quadratic forms|ax² + bx + c · a(x − h)² + k · a(x − r)(x − s)|The vertex is (h, k) and the axis is x = −b/(2a). When real roots exist, r and s are zeros.
+Root sum and product|r + s = −b/a · rs = c/a|These follow by expanding a(x − r)(x − s). For missing coefficients, compare like powers of x.
+Completing the square|x² + bx = (x + b/2)² − (b/2)²|If the leading coefficient is not 1, factor it out of the x² and x terms first.
+Rational expressions and domains|Denominators ≠ 0 · even-root radicands ≥ 0|Keep the original exclusions after canceling factors. A denominator containing an even root must be nonzero as well.
+Nonlinear systems|For y = f(x) and y = g(x), solve f(x) = g(x).|Use each valid x to find y, and verify it in both equations. Each solution is a graph intersection.
+Exponential models|f(t) = A(1 ± r)^(t/k)|A is the initial value. r is the decimal rate of change per k units of time. Linear change adds a constant. Exponential change multiplies by a constant.
+Function notation and graph shifts|g(x) = f(x − h) + k|For positive h and k, shift right h and up k. Negative inputs reverse the shift directions. A negative outside the function reflects across the x-axis.
+Average rate of change|(f(b) − f(a))/(b − a)|This is the slope of the line through two points on the graph. A quadratic’s average rate of change between inputs equally spaced around its axis is 0.
+# Problem-Solving and Data Analysis
+Rates, proportions, and units|a/b = c/d → ad = bc · distance = rate × time|Choose equivalent ratios and multiply by conversion factors so unwanted units cancel.
+Percentages|part = decimal rate × whole · % change = (new − old)/old × 100%|Use 1 + r for an increase and 1 − r for a decrease. Multiply successive change factors.
+Interest|Simple: A = P(1 + rt) · Compound: A = P(1 + r/n)^(nt)|P is principal, r is annual rate as a decimal, t is years, and n is the number of compounding periods per year.
+Center and spread|Mean = sum/count · range = max − min · IQR = Q₃ − Q₁|The median is the middle ordered value or mean of the middle two. Standard deviation measures spread. Adding a constant leaves it unchanged, while scaling by k multiplies it by ∣k∣.
+Weighted mean|Mean = Σ(value × frequency)/Σ(frequency)|Multiply each value by its count before adding. In a histogram read interval counts. A box plot shows quartiles but generally does not provide an exact mean.
+Scatterplots and residuals|Residual = observed − predicted|Look for direction, form, and strength. The slope is predicted change per input unit. Predictions beyond observed inputs are extrapolations.
+Probability|P(A ∣ B) = P(A and B)/P(B), P(B) > 0|For equally likely outcomes use favorable/total. For conditional probability, count within the given group.
+Combined events|P(A or B) = P(A) + P(B) − P(A and B)|The complement has probability 1 − P(A). For independent events, multiply the two probabilities for “and.” Without replacement, update the remaining counts.
+Inference and margin of error|Interval = estimate ± margin of error|Sample means and proportions estimate population values. With comparable methods and confidence levels, larger random samples tend to yield smaller margins of error.
+Sampling and experiments|Random sampling supports generalization. Random assignment supports causal inference.|Generalize to the population sampled. Observational studies can show associations. A well-designed randomized experiment can support a causal conclusion.
+# Geometry and Trigonometry
+Circle area and circumference|A = πr² · C = 2πr|The radius is half the diameter.|provided
+Rectangle and triangle areas|A = ℓw · A = bh/2|In a triangle the height is perpendicular to the chosen base.|provided
+Pythagorean theorem|a² + b² = c²|The hypotenuse c is opposite the right angle.|provided
+Special right triangles|45°–45°–90°: x, x, x√2 · 30°–60°–90°: x, x√3, 2x|The sides are listed shortest to longest.|provided
+Prism and cylinder volumes|V = ℓwh · V = πr²h|Each volume is base area times perpendicular height.|provided
+Sphere, cone, and pyramid volumes|Sphere: 4πr³/3 · cone: πr²h/3 · rectangular pyramid: ℓwh/3|The cone or pyramid volume is one third of base area times height.|provided
+Angle totals|Triangle: 180° · full circle: 360° = 2π radians|One radian is 180°/π. Multiply degrees by π/180 to convert to radians.|provided
+Area, perimeter, and surface area|Parallelogram: bh · trapezoid: (b₁ + b₂)h/2 · rectangle perimeter: 2(ℓ + w)|Add exterior face areas for surface area. A closed cylinder has surface area 2πr² + 2πrh.
+Similarity and congruence|Lengths scale by k, areas by k², and volumes by k³.|Similar triangles have equal corresponding angles and proportional sides. AA proves similarity. SSS, SAS, ASA, AAS, and hypotenuse–leg can prove congruence under their respective conditions.
+Lines and angles|Complementary: 90° · supplementary: 180°|Vertical angles are equal. For parallel lines, corresponding and alternate interior angles are equal, and same-side interior angles are supplementary.
+Right-triangle trigonometry|sin θ = opp/hyp · cos θ = adj/hyp · tan θ = opp/adj|For acute θ, sin θ = cos(90° − θ).
+Coordinate geometry|d = √((x₂ − x₁)² + (y₂ − y₁)²) · midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)|The distance formula is the Pythagorean theorem on the coordinate grid.
+Circle in the coordinate plane|(x − h)² + (y − k)² = r²|The center is (h, k). Complete both squares to read the center and radius from expanded form.
+Arcs, sectors, and tangents|Arc: rθ · sector area: r²θ/2 (θ in radians)|With degrees, multiply circumference or area by θ/360. The radius to a point of tangency is perpendicular to the tangent. An inscribed angle is half its intercepted arc measure.
+Unit circle|(x, y) = (cos θ, sin θ)|Measure θ from the positive x-axis. Tangent is sin θ/cos θ when cos θ ≠ 0.

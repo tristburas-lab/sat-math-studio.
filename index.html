@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An offline SAT Math practice and formula hub for Schoolhouse sessions.">
+<meta name="theme-color" content="#fffaf6">
+<title>Schoolhouse Sessions | SAT Math Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">∑</span><span>SAT Math Studio<small>Schoolhouse sessions</small></span></a>
+<nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="practice.html" data-tab="practice">Practice</a><a href="formulas.html" data-tab="formulas">Formulas</a><a href="rules.html" data-tab="rules">Rules &amp; sources</a></nav>
+</div></header>
+<main id="main" class="wrap" tabindex="-1">
+<section id="home" class="view" aria-labelledby="home-title">
+<div class="hero">
+<div class="hero-copy"><p class="kicker">SESSION STUDY HUB</p><h1 id="home-title">Get ready for<br>SAT Math.</h1><p>Build confidence across all four domains with 100 original practice questions, worked solutions, and a formula guide.</p><div class="actions"><button id="start" class="btn primary" type="button">Start practice</button><a class="btn secondary" href="formulas.html">Browse formulas</a></div></div>
+<canvas id="hero-art" width="510" height="360" aria-hidden="true"></canvas>
+</div>
+<div class="home-layout"><div class="dashboard"><div><p class="kicker accent">PRACTICE BY DOMAIN</p><h2>Choose what to work on.</h2></div><div class="progress-summary" id="summary"></div></div>
+<div id="domain-cards" class="cards"></div>
+<div class="session"><span class="session-icon" aria-hidden="true">✓</span><div><h3>Pick up where you left off</h3><p>Answers, bookmarks, and progress are saved in this browser.</p></div><button class="btn secondary" id="review" type="button">Review missed questions</button></div></div>
+</section>
+
+
+
+</main>
+<footer class="foot"><div class="wrap"><span>SAT Math Studio · Independent practice for Schoolhouse sessions</span><span class="footer-links"><a href="rules.html">Sources</a></span></div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

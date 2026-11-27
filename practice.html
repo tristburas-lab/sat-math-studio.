@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An offline SAT Math practice and formula hub for Schoolhouse sessions.">
+<meta name="theme-color" content="#fffaf6">
+<title>Practice | SAT Math Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="practice">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">∑</span><span>SAT Math Studio<small>Schoolhouse sessions</small></span></a>
+<nav aria-label="Main navigation"><a href="index.html" data-tab="home">Home</a><a href="practice.html" aria-current="page">Practice</a><a href="formulas.html" data-tab="formulas">Formulas</a><a href="rules.html" data-tab="rules">Rules &amp; sources</a></nav>
+</div></header>
+<main id="main" class="wrap" tabindex="-1">
+
+<section id="practice" class="view" aria-labelledby="practice-title">
+<div class="section-head"><div><p class="kicker accent">QUESTION BANK</p><h1 id="practice-title">Practice SAT Math</h1><p>Choose a domain and work through questions at your own pace.</p></div><div class="page-emblem" aria-hidden="true">x²</div></div>
+<div class="filters">
+<label>Domain<select id="domain"></select></label>
+<label>Question status<select id="mode"><option value="all">All questions</option><option value="unanswered">Unanswered</option><option value="missed">Missed</option><option value="saved">Bookmarked</option></select></label>
+<a class="utility" href="formulas.html?sheet=1">Test-day formula sheet</a>
+</div>
+<div class="practice-layout"><article id="question" class="question" aria-label="Current question"></article><aside class="navigator" aria-label="Question navigator"><h2>Question navigator</h2><p id="set-summary"></p><div id="grid"></div><p class="legend"><span class="good">✓</span> Correct <span class="bad">×</span> Missed <span class="marked">★</span> Saved</p></aside></div>
+</section>
+
+
+</main>
+<footer class="foot"><div class="wrap"><span>SAT Math Studio · Independent practice for Schoolhouse sessions</span><span class="footer-links"><a href="rules.html">Sources</a></span></div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
