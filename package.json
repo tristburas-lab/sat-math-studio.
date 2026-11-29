@@ -1,0 +1,19 @@
+{
+  "name": "sat-math-studio",
+  "version": "1.0.0",
+  "description": "An independent, orange-and-white SAT Math practice site for Schoolhouse sessions",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "sat",
+    "math",
+    "practice"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
